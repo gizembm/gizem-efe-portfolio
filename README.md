@@ -6,6 +6,14 @@ Portfolyo; eğitim geçmişimi, deneyimlerimi, teknik yetkinliklerimi, projeleri
 
 ---
 
+## 🌍 Canlı Önizleme
+
+Portfolyoyu buradan ziyaret edebilirsiniz:
+
+**🔗 https://gizem-efe-portfolio.vercel.app/**
+
+---
+
 ## 📖 Hakkında
 
 Bu proje, React ve Vite kullanılarak geliştirilmiş modern bir portfolyo web sitesidir.
