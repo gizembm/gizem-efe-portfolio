@@ -1,44 +1,88 @@
-# Gizem Efe — Portföy Sitesi
+# 🌐 Gizem Efe | Kişisel Portfolyo
 
-Vite + React + Tailwind CSS ile kurulmuş, termal görüntüleme (ironbow) renk paletinden
-esinlenilmiş bir portföy sitesi.
+Bu repo, kişisel portfolyo web sitemin kaynak kodlarını içermektedir.
 
-## Kurulum
+Portfolyo; eğitim geçmişimi, deneyimlerimi, teknik yetkinliklerimi, projelerimi, akademik yayınlarımı ve iletişim bilgilerimi modern, etkileşimli ve responsive bir arayüz ile sunmak amacıyla geliştirilmiştir.
+
+---
+
+## 📖 Hakkında
+
+Bu proje, React ve Vite kullanılarak geliştirilmiş modern bir portfolyo web sitesidir.
+
+Portfolyoda aşağıdaki bölümler bulunmaktadır:
+
+- 👋 Hakkımda
+- 🎓 Eğitim
+- 💼 Deneyim
+- 🛠️ Teknik Yetkinlikler
+- 🚀 Projeler
+- 📄 Akademik Yayınlar
+- 📬 İletişim
+
+Tasarım sürecinde modern kullanıcı deneyimi ön planda tutulmuş olup animasyonlar, etkileşimli bileşenler ve tamamen responsive bir yapı tercih edilmiştir.
+
+---
+
+## ✨ Özellikler
+
+- Modern ve minimalist arayüz
+- Responsive tasarım
+- Animasyonlu geçişler
+- Hareketli arka plan efektleri
+- Scroll tabanlı etkileşimler
+- Cam (Glassmorphism) tasarım öğeleri
+- Proje kartları
+- Akademik yayın bölümü
+- GitHub ve LinkedIn entegrasyonu
+
+---
+
+## 🛠️ Kullanılan Teknolojiler
+
+- React
+- Vite
+- Tailwind CSS
+- Framer Motion
+- JavaScript (ES6+)
+
+---
+
+## 🚀 Kurulum
+
+Projeyi kendi bilgisayarınızda çalıştırmak için:
 
 ```bash
+git clone https://github.com/gizembm/gizem-efe-portfolio.git
+
+cd gizem-efe-portfolio
+
 npm install
+
 npm run dev
 ```
 
-Tarayıcıda `http://localhost:5173` adresini aç.
 
-## Yapı
+## 📬 İletişim
 
-```
-src/
-  components/   → her bölüm için ayrı component (Hero, Education, Experience, Projects, Skills, Publications, Contact)
-  data/         → içerik verisi (education.js, experience.js, projects.js) — kod dokunmadan güncellenebilir
-  index.css     → Tailwind + global stiller
-tailwind.config.js → renk paleti (thermal.*) ve font tanımları burada
-```
+📧 E-posta
 
-## İçerik güncelleme
+> efegizem562@gmail.com
 
-- Yeni proje eklemek için `src/data/projects.js` içine bir obje ekle.
-- Deneyim/eğitim güncellemek için `src/data/experience.js` ve `src/data/education.js` dosyalarını düzenle.
-- `featured: true` olan proje otomatik olarak büyük kart olarak gösterilir (şu an tez projesi).
+💼 LinkedIn
 
-## Sırada ne var
+> https://www.linkedin.com/in/gizem-efe-334a31260/
 
-- [ ] Gerçek proje görsellerini/ekran görüntülerini `public/` altına ekleyip kartlara bağlamak
-- [ ] Deploy: Vercel veya Netlify (StockWise projesi zaten Netlify'da — aynı akışı kullanabilirsin)
-- [ ] `npm run build` ile production build alıp deploy etmek
+💻 GitHub
 
-## Deploy (Vercel örneği)
+> https://github.com/gizembm
 
-```bash
-npm install -g vercel
-vercel
-```
+---
 
-veya GitHub reposunu Vercel/Netlify'a bağlayıp otomatik deploy kurabilirsin.
+## 📄 Lisans
+
+Bu proje yalnızca kişisel portfolyo amacıyla geliştirilmiştir.
+
+Kodların veya tasarımın kullanılması durumunda kaynak gösterilmesi rica olunur.
+
+---
